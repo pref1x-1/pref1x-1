@@ -1,51 +1,67 @@
 # Adam Marhasin
 
-**Student developer · Software, AI & experiences that feel good to use**
+**Student Software Developer · Native Desktop Applications · AI Systems**
 
-Building as **Pref1x** — from the first idea to the last little detail.
+Building as **Pref1x**. Based in Israel, learning by designing, building, testing, and refining real software.
+
+I am particularly interested in native desktop development, software architecture, artificial intelligence, and thoughtful user interfaces. My current focus is building responsive Windows applications with Rust and GPUI, with an emphasis on performance, security, and maintainability.
 
 ---
 
-### Hey, I'm Adam.
+## Current focus
 
-I'm a student developer from Israel who loves turning ideas into working software. I spend a lot of my time exploring **AI, full-stack development, desktop apps, and automation** — usually learning something new along the way.
+### [R&A Studio Velocity](https://github.com/RA-Network-Dev-Studio/R-A-Software-Studio)
 
-I enjoy both sides of building: making things **actually work** and making them **a pleasure to use**. I care about interfaces that feel intentional — good typography, clear layouts, subtle motion, and no unnecessary complexity.
+A native launcher and smart workspace developed collaboratively for R&A Studio. Velocity brings development tools, communication, project synchronization, and real-time collaboration into a single Windows application.
 
-Most of my projects start with a simple thought: *“What if I built this myself?”*
+Originally built with Electron, the application has been rebuilt around Rust and GPUI to reduce runtime overhead and provide a more responsive native experience.
 
-### Current focus — SHIFT
+- Native GPU-accelerated interface using GPUI and Direct3D 11.
+- Project boards, quick chat, developer utilities, live file synchronization, and encrypted snapshots.
+- Native voice, video, and screen sharing.
+- Security-conscious architecture with Argon2id, AES-256-GCM, Windows DPAPI, and Noise XX.
 
-**Performance without compromise.**
+**Status:** Beta / internal staff preview · **Platform:** Windows 11 x64
 
-SHIFT is a PC optimization tool currently in development, with a focus on performance, system stability, safety, and user control.
+The project's documented beta measurements include a 26.21 MiB idle private working set and 0.062% idle CPU on the board screen. These are reference measurements, not universal performance guarantees. See the [project documentation](https://github.com/RA-Network-Dev-Studio/R-A-Software-Studio) for methodology and limitations.
 
-The goal is simple: practical optimization without unnecessary complexity or misleading performance claims.
+## Selected projects
 
-**In development** · Project links to follow.
+| Project | Description |
+| --- | --- |
+| **Relay** | A native music launcher project exploring Rust, GPUI, efficient playback workflows, and Discord integration. |
+| [**MINI ADAM**](https://github.com/pref1x-1/MiniAdam-AI) | A local AI desktop companion built around Ollama, model management, and personal AI workflows. |
+| [**Animex**](https://github.com/pref1x-1/Animex) | An anime discovery and library project, exploring advanced search, watch tracking, and personalized discovery. |
+| [**PREF1X SHIELD**](https://github.com/pref1x-1/Pref1x-Shield-System) | Discord server protection, moderation, and management tools. |
+| **Pref1x Labs** | A collection of software experiments, desktop utilities, web applications, and automation ideas. |
 
-### Other projects
+Selected projects represent ongoing work and earlier experiments, rather than a list of production-ready releases.
 
-| Project | What I'm exploring |
-|---|---|
-| **MINI ADAM** | A local Windows AI companion powered by Ollama, with memory, model management, and an optional personal voice. |
-| **Pref1x Labs** | My home for web apps, desktop tools, bots, and experiments. |
-| **PREF1X SHIELD** | Discord server protection, moderation, and management tools. |
-| **SchoolFlow** | A more useful student workspace with calendars and school tools. |
+## Technology & learning
 
-### Tools I like working with
+| Area | Technologies |
+| --- | --- |
+| Native desktop | Rust, GPUI, Tokio, Windows |
+| Programming | Rust, Java, TypeScript, JavaScript, Python, Go |
+| Web development | Next.js, Node.js, HTML, CSS |
+| Data & infrastructure | SQL, Supabase, Vercel |
+| Artificial intelligence | Ollama, local language models, AI agents |
+| Engineering workflow | Git, GitHub, Cargo, automated testing |
 
-`JavaScript` · `TypeScript` · `Node.js` · `Next.js` · `HTML / CSS` · `Go` · `Python` · `SQL` · `Supabase` · `Vercel` · `Ollama` · `Git / GitHub`
+## Engineering principles
 
-### How I like to build
+- **Performance by design.** Measure resource usage and avoid unnecessary runtime overhead.
+- **Security by design.** Consider data protection, trust boundaries, and safe defaults from the beginning.
+- **Intentional interfaces.** Clear typography, consistent components, meaningful interactions, and minimal visual noise.
+- **Maintainable architecture.** Prefer understandable code, explicit responsibilities, and practical automated tests.
+- **Continuous learning.** Build real projects, investigate failures, and improve through iteration.
 
-- **Function first.** A beautiful interface means little if the product doesn't work.
-- **Make it feel human.** Clear writing, intuitive flows, and details that make the experience easier.
-- **Keep improving.** Build, test, break things, fix them, and ship a better version.
-- **Stay curious.** There's always something new to learn.
+## Find me
+
+[GitHub / Pref1x](https://github.com/pref1x-1) · [R&A Network Dev Studio](https://github.com/RA-Network-Dev-Studio)
 
 ---
 
 *Build something useful. Make it feel effortless.*
 
-**— Adam / Pref1x**
+**Adam / Pref1x**
